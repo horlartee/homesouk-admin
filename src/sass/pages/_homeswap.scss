@@ -1,0 +1,20 @@
+.App-homeswap__container {
+  border-radius: 16px;
+  background: #fff;
+  min-height: 686px;
+  .App-home__comingsoon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 600px;
+
+    h3 {
+      color: #000;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+    }
+  }
+}

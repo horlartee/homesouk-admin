@@ -1,0 +1,27 @@
+.files-ui-dropzone-extra-default {
+  border: 1px dashed rgba(0, 0, 0, 0.5) !important;
+  margin-top: 14px;
+  padding: 56px;
+  min-height: 315px !important;
+}
+
+.fui-dropzone-root
+  .fui-dropzone-border
+  .files-ui-dropzone-extra-default
+  .clickable {
+  z-index: 99 !important;
+}
+
+.files-ui-footer-border-rd-top-bg-color-default {
+  display: none !important;
+  z-index: 999 !important;
+}
+
+.files-ui-dropzone-children-container label {
+  font-size: 15px;
+  display: none;
+}
+
+.files-ui-header {
+  display: none !important;
+}

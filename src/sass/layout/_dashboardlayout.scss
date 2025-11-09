@@ -1,0 +1,21 @@
+.App__dashboard-layout {
+  min-height: 100vh;
+  height: 100%;
+  .App__dashboard-layout__panel {
+  }
+
+  .App__dashboard-layout__content {
+    margin-left: 285px;
+    width: calc(100% - 285px);
+    min-height: 100vh;
+    height: 100%;
+    padding: 10rem 2rem 2rem 2rem;
+    background: #f6fafb;
+    @media screen and (max-width: 1000px) {
+      margin-left: 0;
+      width: 100%;
+      padding: 10rem 1rem;
+      max-width: 100%;
+    }
+  }
+}

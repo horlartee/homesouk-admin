@@ -1,0 +1,58 @@
+.App__notification {
+  border-radius: 16px;
+  background: #fff;
+  padding: 44px 206px 20px 206px;
+
+  @media (max-width: 768px) {
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 140%;
+
+    @media (max-width: 768px) {
+      font-size: 24px;
+    }
+  }
+
+  .App__notification-item {
+    display: grid;
+    gap: 16px;
+    border-bottom: 1px solid #f3f5f7;
+    background: #fff;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    .notification__items {
+      display: grid;
+      gap: 10px;
+
+      &:hover {
+        cursor: pointer;
+        border-left: 4px solid #024959;
+        padding-left: 10px;
+        transition: 0.3s ease-in-out;
+      }
+      h3 {
+        color: #024959;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 22px;
+      }
+
+      p {
+        color: #303030;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 22px;
+      }
+    }
+  }
+}

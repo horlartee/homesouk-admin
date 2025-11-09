@@ -1,0 +1,241 @@
+.App__helpcenter {
+  border-radius: 16px;
+  background: #fff;
+  padding: 44px 78px 49px;
+
+  @media (max-width: 768px) {
+    padding: 2rem;
+  }
+
+  .App__helpcenter-header {
+    text-align: center;
+    display: grid;
+    gap: 10px;
+
+    h2 {
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 140%;
+
+      @media (max-width: 768px) {
+        font-size: 24px;
+      }
+    }
+
+    p {
+      color: #4f5c67;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+
+      @media (max-width: 768px) {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .App__helpcenter-body {
+    margin-top: 18px;
+
+    .App__helpcenter-body-questions {
+      display: grid;
+      gap: 16px;
+
+      .App__helpcenter-body-questions-link {
+        border-radius: 8px;
+        background: #f3f5f7;
+        height: 100%;
+        padding: 24px 16px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        cursor: pointer;
+        transition: all 0.5s ease-in-out;
+
+        &:hover {
+          border: 1px solid #024959;
+          transition: all 0.3s ease-in-out;
+        }
+
+        h3 {
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 150%;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+
+          @media (max-width: 768px) {
+            font-size: 16px;
+          }
+        }
+      }
+
+      .active {
+        background: #024959;
+        color: #fff;
+        transition: all 0.5s ease-in-out;
+      }
+    }
+  }
+
+  .App__helpcenter-footer {
+    display: flex;
+    gap: 1rem;
+
+    justify-content: flex-end;
+    align-items: center;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    button {
+      border-radius: 5px;
+      background: #024959;
+      box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.12);
+      padding: 15px 48px;
+
+      color: #fff;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+    }
+  }
+}
+
+.App__helpcenter-contact {
+  p {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+
+    @media (max-width: 768px) {
+      font-size: 14px;
+    }
+  }
+  .helpcenter__message {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2rem;
+
+    textarea {
+      color: #282828;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 20px;
+      outline: none;
+      padding: 1em 0;
+      border-bottom: 1px solid #282828;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+      text-wrap: wrap;
+      resize: none;
+
+      &::placeholder {
+        color: #282828;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 20px;
+      }
+    }
+  }
+
+  .helpcenter__submit {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 2.3rem;
+
+    button {
+      border-radius: 5px;
+      background: #024959;
+      box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.12);
+      padding: 15px 48px;
+
+      color: #fff;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+    }
+  }
+
+  .modalhelpcenter__footer {
+    display: grid;
+    gap: 1rem;
+    margin-top: 5rem;
+
+    .helpcenter__footer-items {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      p {
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        color: rgba(0, 0, 0, 0.5);
+      }
+    }
+  }
+}
+
+/* Success Modal */
+.App__helpcenter-contact-success {
+  display: grid;
+  place-items: center;
+  text-align: center;
+
+  .helpcenter__success {
+    display: grid;
+    place-items: center;
+    gap: 1rem;
+    width: 100%;
+
+    h2 {
+      color: #024959;
+      font-size: 26px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 35.65px;
+
+      @media (max-width: 768px) {
+        font-size: 20px;
+      }
+    }
+
+    p {
+      color: #024959;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 28px;
+
+      @media (max-width: 768px) {
+        font-size: 16px;
+      }
+    }
+
+    a {
+      border-radius: 6px;
+      border: 0.775px solid #024959;
+      background: #024959;
+      box-shadow: 6.2px 6.2px 18.6px 0px rgba(2, 2, 70, 0.15);
+      width: 100%;
+      padding: 9.3px 15.5px;
+      color: #fff;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 18.386px;
+    }
+  }
+}

@@ -1,0 +1,138 @@
+.Auth__container {
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(12px);
+  display: flex;
+  padding: 49px 87px 48px 88px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 700px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    padding: 49px 24px 48px 24px;
+  }
+
+  .Auth__container-form {
+    display: grid;
+    gap: 10px;
+    h1 {
+      color: #fff;
+      font-size: 40px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+
+      @media (max-width: 768px) {
+        font-size: 32px;
+      }
+    }
+
+    p {
+      color: #f1f1f1;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      max-width: 496px;
+
+      @media (max-width: 768px) {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .Auth__container-form-body {
+    border-radius: 16px;
+    border: 1px solid rgba(228, 228, 228, 0.6);
+    padding: 32px;
+
+    @media (max-width: 768px) {
+      padding: 8px;
+      border: none;
+    }
+
+    .auth-input {
+      border-radius: 12px;
+      color: #fff;
+    }
+
+    .auth-label,
+    span {
+      color: #fff;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+    }
+
+    span {
+      font-size: 14px;
+    }
+  }
+
+  .Auth__container-form-footer {
+    .Auth__container-form-auth-option {
+      border-radius: 4px;
+      border: 1px solid rgba(102, 102, 102, 0.25);
+      background: #fff;
+      padding: 8px;
+      text-align: center;
+
+      p {
+        color: #333;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+        }
+      }
+
+      a {
+        color: #024959;
+        text-decoration-line: underline;
+      }
+    }
+
+    .Auth__container-form-auth-optionbtn {
+      display: flex;
+      gap: 24px;
+
+      a {
+        width: 100%;
+      }
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .seller-btn {
+        background: #333;
+      }
+    }
+  }
+}
+
+/* Form Label Password */
+
+.auth-label-password {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+.ant-form-item-label > label {
+  width: 100%;
+}

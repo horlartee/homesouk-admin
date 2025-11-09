@@ -1,0 +1,15 @@
+.appmodal__container {
+  height: 100%;
+}
+
+.modal__close {
+  width: 31px;
+  height: 31px;
+  background: #f7f7f7;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  z-index: 1;
+}

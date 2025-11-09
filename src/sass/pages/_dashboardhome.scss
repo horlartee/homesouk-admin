@@ -1,0 +1,110 @@
+.App-home__container {
+  .App-home__container-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+
+    .App-home-cards {
+      display: grid;
+      padding: 28px 93px 28px 16px;
+      gap: 23px;
+      border-radius: 8px;
+      background: #dbe1e7;
+      min-height: 195px;
+      cursor: pointer;
+      color: #282828;
+
+      &:hover {
+        background: #024959;
+        color: #fff;
+
+        .App-home-card-title {
+          background: rgba(255, 255, 255, 0.05);
+        }
+      }
+
+      .App-home-card-title {
+        display: flex;
+        padding: 10px;
+        align-items: flex-start;
+        gap: 10px;
+        border-radius: 60px;
+        background: rgba(67, 67, 67, 0.1);
+        width: 52px;
+        height: 52px;
+      }
+
+      .App-home-card-body {
+        display: grid;
+        gap: 0.4em;
+        p {
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 140%;
+        }
+
+        h3 {
+          font-size: 26px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: 140%;
+        }
+      }
+    }
+  }
+
+  .App-home__container-bottom {
+    border-radius: 16px;
+    background: #fff;
+    padding: 2rem;
+    .App-home__container-bottom-header {
+      display: flex;
+      justify-content: space-between;
+
+      .App-home__container-bottom-item {
+        p {
+          color: #828282;
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+        }
+
+        h2 {
+          color: #0b1354;
+          font-size: 32px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+        }
+
+        h3 {
+          color: #4f4f4f;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+        }
+
+        .drop {
+          color: #024959;
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 300;
+          line-height: normal;
+          letter-spacing: 0.143px;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          gap: 0.2rem;
+        }
+      }
+    }
+  }
+
+  .chart-styles {
+    height: 100% !important;
+    width: 100% !important;
+  }
+}

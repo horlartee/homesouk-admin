@@ -1,0 +1,111 @@
+.planscard {
+  width: 301px;
+  min-height: 530px;
+  border-radius: 10px;
+  padding: 1.4rem;
+  position: relative;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+
+  .planscard-body {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    height: 100%;
+
+    .planscard-amount {
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 49px;
+    }
+
+    .gold {
+      color: #fff;
+
+      span {
+        color: #9cd1dd;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 49px;
+      }
+    }
+
+    .platinum {
+      color: #024959;
+
+      span {
+        color: #4793a4;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 49px;
+      }
+    }
+
+    .planscard-name {
+      font-size: 30px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+    }
+
+    .planscard-description {
+      display: grid;
+      gap: 10px;
+      margin-top: 2rem;
+
+      p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        span {
+          width: 20px;
+          height: 20px;
+          border-radius: 50%;
+          display: grid;
+          place-items: center;
+          padding: 0.1em;
+        }
+      }
+    }
+
+    .planscard-btn {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      margin-top: auto;
+
+      @media (max-width: 768px) {
+        margin-top: 2rem;
+      }
+
+      .planscard-button {
+        width: 223.07px;
+        height: 48.717px;
+        padding: 10.256px 61.537px;
+        border-radius: 28px;
+
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+      }
+
+      .gold {
+        background: #d7f2f8;
+        color: #024959;
+      }
+
+      .platinum {
+        background: #024959;
+        color: #fff;
+      }
+    }
+  }
+}

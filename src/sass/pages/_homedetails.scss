@@ -1,0 +1,429 @@
+.App-home-details {
+  .App-home-details-button {
+    margin-bottom: 26px;
+
+    button {
+      border-radius: 8px;
+      border: 1px solid #282828;
+      color: #282828;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 24px;
+      padding: 12px 28px;
+    }
+  }
+
+  .App__home-details-body {
+    border-radius: 16px;
+    background: #fff;
+    padding: 1rem;
+
+    .App__home-details-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .App__home-details-title {
+        display: grid;
+        gap: 0.5rem;
+
+        h2 {
+          color: #363a3d;
+          font-size: 44px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+
+          @media (max-width: 768px) {
+            font-size: 22px;
+          }
+        }
+
+        p {
+          display: flex;
+          color: #7f7f7f;
+          gap: 0.4rem;
+          align-items: center;
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+
+          @media (max-width: 768px) {
+            font-size: 14px;
+          }
+        }
+      }
+
+      h4 {
+        color: #024959;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 100%;
+
+        @media (max-width: 768px) {
+          font-size: 18px;
+        }
+      }
+    }
+
+    .App__home-details-featured {
+      width: 100%;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        border-radius: 5px;
+      }
+    }
+
+    .App__home-details-featured-grids {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      img {
+        width: 100%;
+      }
+    }
+
+    .App__home-details-description {
+      display: grid;
+      gap: 2rem;
+
+      .details-description {
+        display: grid;
+        gap: 1rem;
+
+        h2 {
+          color: #363a3d;
+          font-size: 32px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+
+          @media (max-width: 768px) {
+            font-size: 24px;
+          }
+        }
+
+        p {
+          color: #3a3a3a;
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+
+          @media (max-width: 768px) {
+            font-size: 14px;
+          }
+        }
+      }
+
+      .details__boxes {
+        border-radius: 10px 0px 0px 10px;
+        background: #fff;
+        max-width: 900px;
+        height: 100px;
+        display: flex;
+        align-items: center;
+
+        @media (max-width: 768px) {
+          flex-direction: column;
+          height: auto;
+          max-width: 100%;
+          align-items: flex-start;
+        }
+
+        .details__boxes-items {
+          border: 1px solid #d9d9d9;
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          padding: 1rem;
+          gap: 10px;
+          width: 100%;
+
+          h2 {
+            color: #282828;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+            letter-spacing: -0.503px;
+          }
+
+          p {
+            color: #282828;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            letter-spacing: -0.503px;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+          }
+        }
+      }
+
+      .App__home-details-mapview {
+        padding: 2rem;
+        background: #f3f3f3;
+
+        h2 {
+          color: #000;
+          font-size: 24px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: 135.9%;
+          display: flex;
+          align-items: center;
+          gap: 18px;
+
+          @media (max-width: 768px) {
+            font-size: 18px;
+          }
+        }
+
+        .details-mapview {
+          display: flex;
+          align-items: center;
+          gap: 60px;
+
+          @media (max-width: 768px) {
+            flex-direction: column;
+            gap: 12px;
+          }
+
+          .details-mapview-content {
+            display: grid;
+            gap: 30px;
+            max-width: 406px;
+
+            h2 {
+              color: #000;
+              font-size: 24px;
+              font-style: normal;
+              font-weight: 700;
+              line-height: 135.9%;
+
+              @media (max-width: 768px) {
+                font-size: 18px;
+              }
+            }
+
+            p {
+              color: #000;
+              font-size: 24px;
+              font-style: normal;
+              font-weight: 400;
+              line-height: 135.9%;
+
+              @media (max-width: 768px) {
+                font-size: 18px;
+              }
+            }
+
+            button {
+              border-radius: 8px;
+              background: #024959;
+              display: flex;
+              width: 290.664px;
+              height: 57.302px;
+              justify-content: center;
+              align-items: center;
+              gap: 8.305px;
+
+              color: #fff;
+              font-size: 20px;
+              font-style: normal;
+              font-weight: 600;
+              line-height: normal;
+
+              @media (max-width: 768px) {
+                font-size: 16px;
+                width: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .App__home-details-owner {
+      display: flex;
+      gap: 40px;
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .App__home-details-owner-card {
+        border-radius: 16px;
+        border: 0.48px solid rgba(0, 0, 0, 0.5);
+        background: #fff;
+        display: flex;
+        padding: 30px 27px 59px 28px;
+        flex-direction: column;
+        align-items: center;
+        min-width: 396px;
+
+        &:hover {
+          border: 1px solid #024959;
+          cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+          padding: 1rem;
+          width: 100%;
+          min-width: unset;
+        }
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: contain;
+        }
+
+        h2 {
+          color: #000;
+          font-size: 24px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+        }
+
+        p {
+          color: #3a3a3a;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          padding-top: 10px;
+        }
+      }
+
+      .App__home-details-owner-form {
+        width: 100%;
+        height: 530px;
+        padding: 1.5rem;
+        border-radius: 15.361px;
+        border: 0.48px solid rgba(0, 0, 0, 0.5);
+        background: #fff;
+
+        @media (max-width: 768px) {
+          padding: 1rem;
+          height: auto;
+        }
+
+        .owner-contact-header {
+          display: flex;
+          align-items: center;
+          gap: 24px;
+
+          @media (max-width: 768px) {
+            flex-direction: column;
+            gap: 12px;
+          }
+
+          .owner-contact-title {
+            display: grid;
+            gap: 0.5rem;
+
+            h2 {
+              color: #000;
+              font-size: 24px;
+              font-style: normal;
+              font-weight: 600;
+              line-height: normal;
+            }
+
+            p {
+              color: #3a3a3a;
+              font-size: 14px;
+              font-style: normal;
+              font-weight: 400;
+              line-height: normal;
+            }
+          }
+        }
+
+        .contact-form-items {
+          display: grid;
+          gap: 24px;
+
+          input,
+          textarea {
+            display: flex;
+            height: 48px;
+            padding: 11.52px 19.201px;
+            align-items: center;
+            gap: 9.6px;
+            flex-shrink: 0;
+            border: 0.96px solid #e0e0e0;
+            outline: #024959;
+
+            &:focus {
+              border: 1px solid #024959;
+            }
+          }
+
+          textarea {
+            min-height: 90px;
+            resize: none;
+          }
+
+          button {
+            display: flex;
+            height: 48px;
+            padding: 11.52px 23.041px;
+            justify-content: center;
+            align-items: center;
+            gap: 9.6px;
+            border-radius: 8px;
+            background: #024959;
+            color: #fff;
+            font-size: 15px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            text-transform: capitalize;
+          }
+        }
+      }
+    }
+
+    .App__home-details-similar-listing {
+      .similar-title {
+        color: #363a3d;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        margin-bottom: 0.5rem;
+
+        @media (max-width: 768px) {
+          font-size: 20px;
+        }
+      }
+
+      .similar-listings {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+
+        @media (max-width: 1024px) {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media (max-width: 768px) {
+          grid-template-columns: repeat(1, 1fr);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,136 @@
+.homecard__container {
+  border-radius: 16px;
+  border: 1px solid #f4f4f4;
+  background: #fff;
+  padding: 10px;
+  display: grid;
+  gap: 12px;
+  min-height: 320px;
+  max-width: 100%;
+  width: 100%;
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    border: 1px solid #024959;
+    cursor: pointer;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .homecard__image {
+    width: 100%;
+    position: relative;
+
+    img {
+      width: 100%;
+      border-radius: 16px 16px 0px 0px;
+      object-fit: contain;
+    }
+
+    .homecard__image-badge {
+      position: absolute;
+      top: 5px;
+      right: 3%;
+
+      display: inline-flex;
+      padding: 8px;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+
+      border-radius: 8px;
+      background: linear-gradient(
+        180deg,
+        rgba(2, 73, 89, 0.3) 0%,
+        rgba(2, 73, 89, 0.3) 100%
+      );
+      backdrop-filter: blur(16.352458953857422px);
+
+      p {
+        color: #fff;
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        letter-spacing: 0.409px;
+      }
+    }
+  }
+
+  .homecard__body {
+    display: grid;
+    gap: 8px;
+    h2 {
+      color: #363a3d;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+    }
+
+    h3 {
+      color: #024959;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 100%;
+    }
+
+    .homecard__location {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      p {
+        color: #7f7f7f;
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+    }
+
+    .homecard__features {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      .homecard__feature-item {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+
+        p {
+          color: #7f7f7f;
+          font-size: 10px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+        }
+      }
+    }
+  }
+
+  .homecard__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .homecard__footer-items {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      p {
+        color: #001014;
+        text-align: center;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+    }
+  }
+}

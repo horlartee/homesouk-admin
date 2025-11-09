@@ -1,0 +1,139 @@
+.App__profile {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 6rem;
+  border-radius: 16px;
+  background: #fff;
+  min-height: 742px;
+  padding: 6rem 1.2em 0;
+
+  @media screen and (max-width: 768px) {
+    padding: 6rem 1em 0;
+  }
+
+  .App__profile-navigation {
+    button {
+      display: flex;
+      padding: 12px 28px;
+      align-items: flex-start;
+      gap: 10px;
+      border-radius: 8px;
+      border: 1px solid #282828;
+
+      color: #282828;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 24px;
+    }
+  }
+
+  .App__profile-header {
+    h1 {
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 140%;
+
+      @media screen and (max-width: 768px) {
+        font-size: 24px;
+      }
+    }
+
+    h2 {
+      font-size: 22px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 28px;
+    }
+
+    p {
+      color: #707070;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 20px;
+    }
+
+    button {
+      display: flex;
+      width: 200px;
+      height: 44px;
+      padding: 12px 24px;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      border-radius: 8px;
+      background: #024959;
+
+      color: #fff;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+    }
+  }
+
+  .App__profile-actions {
+    margin-top: 10px;
+    display: grid;
+    gap: 10px;
+    place-items: center;
+    margin-top: 20px;
+    a {
+      display: flex;
+      align-items: center;
+      padding: 16px;
+      height: 64px;
+      gap: 20px;
+      border-radius: 8px;
+      border: 1px solid #878787;
+      background: #fff;
+      min-width: 420px;
+
+      color: #282828;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 24px;
+
+      span {
+        border-radius: 8px;
+        background: #024959;
+        padding: 4px;
+      }
+
+      @media screen and (max-width: 768px) {
+        min-width: 100%;
+      }
+    }
+  }
+}
+
+/* App__profile form */
+.App__profile-form {
+  margin: 0 auto;
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+  }
+}
+
+.profile-panel-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #024959;
+  display: grid;
+  place-items: center;
+
+  h4 {
+    color: #fff;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    font-weight: 600;
+  }
+}

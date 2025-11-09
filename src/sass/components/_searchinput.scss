@@ -1,0 +1,28 @@
+.Search-input {
+  position: relative;
+  width: 100%;
+  input {
+    border-radius: 60px;
+    border: 1px solid #b7bfc5;
+    background: #fff;
+    min-width: 297px;
+    width: 100%;
+    padding: 12px 24px;
+
+    &:focus {
+      border: 1px solid #024959;
+      outline: #024959;
+    }
+  }
+
+  .Search-input__icon {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+    color: #fff;
+
+    border-left: 1px solid #b7bfc5;
+    padding-left: 14px;
+  }
+}

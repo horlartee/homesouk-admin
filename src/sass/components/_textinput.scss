@@ -1,0 +1,24 @@
+.text-input {
+  width: 100%;
+  //min-width: 435px;
+  height: 61px;
+  padding: 18px;
+  border-radius: 5px;
+
+  border: 1px solid #b0b0b0;
+  background: inherit;
+  outline: #024959;
+  font-size: 16px;
+
+  @media screen and (max-width: 768px) {
+    min-width: 100%;
+  }
+
+  &:focus {
+    border: 2px solid #024959;
+  }
+
+  &--error {
+    border: 1px solid #ff0000;
+  }
+}

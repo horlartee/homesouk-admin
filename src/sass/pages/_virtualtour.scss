@@ -1,0 +1,31 @@
+.App-home-panoview {
+  border-radius: 16px;
+  background: #fff;
+  padding: 34px 33px 74px 34px;
+  margin-top: 18px;
+
+  display: grid;
+  gap: 20px;
+
+  .panoview-item {
+    display: grid;
+    gap: 10px;
+    .pano {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+
+      h2 {
+        color: #000;
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+
+        @media (max-width: 768px) {
+          font-size: 22px;
+        }
+      }
+    }
+  }
+}
